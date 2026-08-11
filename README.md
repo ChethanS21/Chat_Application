@@ -258,7 +258,7 @@ The final submission contains:
 ## GitHub Repository
 
 ```text
-YOUR_GITHUB_REPOSITORY_URL
+https://github.com/ChethanS21
 ```
 
 ## Live Frontend
