@@ -254,8 +254,7 @@ The final submission contains:
 * Live frontend application
 * Deployed backend
 * README.md
-* Screen recording of the application
-
+  
 ## GitHub Repository
 
 ```text
@@ -273,16 +272,6 @@ https://chat-application-cyan-two-35.vercel.app/login
 ```text
 https://chat-application-backend-theta-six.vercel.app
 ```
-
-## Screen Recording
-
-```text
-YOUR_GOOGLE_DRIVE_SCREEN_RECORDING_URL
-```
-
-> Replace the placeholders above with your actual GitHub repository and Google Drive screen-recording links before submission.
-
----
 
 # 👨‍💻 Developer
 
